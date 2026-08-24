@@ -27,6 +27,9 @@ organic chemistry submission, which shares nothing with the others, scores
 cleanly: 0.70 and 0.62 for the on-topic submissions, 0.17 for the off-topic one.
 Handwriting the system has never seen, ranked correctly, with no typing involved.
 
+Those four documents are in [`samples/`](samples), so this run is reproducible:
+upload all four and paste any paragraph about machine learning as the answer key.
+
 ## How it works
 
 ```
@@ -109,6 +112,7 @@ Set `DJANGO_SECRET_KEY` for anything other than local use.
 | `home/handwritten_text.h5` | a smaller earlier model, kept for reference; the pipeline does not load it |
 | `handwriting/` | Django project configuration |
 | `recognition-spellchecking-plagiarism_module/` | training and spell-checking notebooks |
+| `samples/` | the four handwritten PDFs used in the example above |
 | `results/` | screenshots of the running system |
 
 Not committed: Django's `media/` directory, which is runtime storage rather than
