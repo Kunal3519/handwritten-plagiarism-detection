@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+
+# runtime data: uploaded assignments and the local database
+media/
+db.sqlite3
+
+# large training checkpoints, see README
+two-weights-*.h5
